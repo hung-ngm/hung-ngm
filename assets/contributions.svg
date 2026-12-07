@@ -5,7 +5,7 @@
 <circle cx="32" cy="28" r="5" fill="#39d353" opacity=".2"/><circle cx="32" cy="28" r="2.5" fill="#39d353"/>
 <text x="42" y="32" class="t" fill="#58a6ff">Contributions</text>
 <rect x="1694" y="14" width="160" height="22" rx="11" fill="#39d353" opacity=".12"/>
-<text x="1774" y="29" text-anchor="middle" class="b" fill="#39d353">2,595 contributions</text>
+<text x="1774" y="29" text-anchor="middle" class="b" fill="#39d353">2,605 contributions</text>
 <line x1="24" y1="60" x2="1854" y2="60" stroke="#30363d" stroke-width=".5"/>
 <text x="52" y="74" class="l">Dec</text>
 <text x="188" y="74" class="l">Jan</text>
@@ -751,8 +751,10 @@
 <text x="1800.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">5</text>
 <rect x="1786" y="288" width="28" height="28" rx="3" fill="#006d32"><title>2026-12-05: 2</title></rect>
 <text x="1800.0" y="308.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">2</text>
-<rect x="1820" y="84" width="28" height="28" rx="3" fill="#161b22"><title>2026-12-06: 0</title></rect>
-<text x="1834.0" y="104.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#8b949e" opacity=".55" pointer-events="none">0</text>
+<rect x="1820" y="84" width="28" height="28" rx="3" fill="#26a641"><title>2026-12-06: 4</title></rect>
+<text x="1834.0" y="104.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">4</text>
+<rect x="1820" y="118" width="28" height="28" rx="3" fill="#26a641"><title>2026-12-07: 6</title></rect>
+<text x="1834.0" y="138.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">6</text>
 <text x="52" y="348" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" fill="#8b949e">Less</text>
 <rect x="88" y="334" width="26" height="26" rx="3" fill="#161b22"/>
 <rect x="119" y="334" width="26" height="26" rx="3" fill="#0e4429"/>
