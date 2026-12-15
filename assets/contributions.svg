@@ -5,7 +5,7 @@
 <circle cx="32" cy="28" r="5" fill="#39d353" opacity=".2"/><circle cx="32" cy="28" r="2.5" fill="#39d353"/>
 <text x="42" y="32" class="t" fill="#58a6ff">Contributions</text>
 <rect x="1694" y="14" width="160" height="22" rx="11" fill="#39d353" opacity=".12"/>
-<text x="1774" y="29" text-anchor="middle" class="b" fill="#39d353">2,670 contributions</text>
+<text x="1774" y="29" text-anchor="middle" class="b" fill="#39d353">2,755 contributions</text>
 <line x1="24" y1="60" x2="1854" y2="60" stroke="#30363d" stroke-width=".5"/>
 <text x="52" y="74" class="l">Dec</text>
 <text x="154" y="74" class="l">Jan</text>
@@ -169,10 +169,10 @@
 <text x="406.0" y="138.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#8b949e" opacity=".55" pointer-events="none">0</text>
 <rect x="392" y="152" width="28" height="28" rx="3" fill="#161b22"><title>2026-02-24: 0</title></rect>
 <text x="406.0" y="172.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#8b949e" opacity=".55" pointer-events="none">0</text>
-<rect x="392" y="186" width="28" height="28" rx="3" fill="#0e4429"><title>2026-02-25: 1</title></rect>
-<text x="406.0" y="206.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
-<rect x="392" y="220" width="28" height="28" rx="3" fill="#39d353"><title>2026-02-26: 19</title></rect>
-<text x="406.0" y="238.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">19</text>
+<rect x="392" y="186" width="28" height="28" rx="3" fill="#161b22"><title>2026-02-25: 0</title></rect>
+<text x="406.0" y="206.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#8b949e" opacity=".55" pointer-events="none">0</text>
+<rect x="392" y="220" width="28" height="28" rx="3" fill="#39d353"><title>2026-02-26: 18</title></rect>
+<text x="406.0" y="238.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">18</text>
 <rect x="392" y="254" width="28" height="28" rx="3" fill="#161b22"><title>2026-02-27: 0</title></rect>
 <text x="406.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#8b949e" opacity=".55" pointer-events="none">0</text>
 <rect x="392" y="288" width="28" height="28" rx="3" fill="#161b22"><title>2026-02-28: 0</title></rect>
@@ -269,7 +269,7 @@
 <text x="644.0" y="170.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">24</text>
 <rect x="630" y="186" width="28" height="28" rx="3" fill="#26a641"><title>2026-04-15: 5</title></rect>
 <text x="644.0" y="206.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">5</text>
-<rect x="630" y="220" width="28" height="28" rx="3" fill="#39d353"><title>2026-04-16: 7</title></rect>
+<rect x="630" y="220" width="28" height="28" rx="3" fill="#26a641"><title>2026-04-16: 7</title></rect>
 <text x="644.0" y="240.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">7</text>
 <rect x="630" y="254" width="28" height="28" rx="3" fill="#26a641"><title>2026-04-17: 3</title></rect>
 <text x="644.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">3</text>
@@ -281,7 +281,7 @@
 <text x="678.0" y="138.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">2</text>
 <rect x="664" y="152" width="28" height="28" rx="3" fill="#26a641"><title>2026-04-21: 3</title></rect>
 <text x="678.0" y="172.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">3</text>
-<rect x="664" y="186" width="28" height="28" rx="3" fill="#39d353"><title>2026-04-22: 7</title></rect>
+<rect x="664" y="186" width="28" height="28" rx="3" fill="#26a641"><title>2026-04-22: 7</title></rect>
 <text x="678.0" y="206.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">7</text>
 <rect x="664" y="220" width="28" height="28" rx="3" fill="#26a641"><title>2026-04-23: 5</title></rect>
 <text x="678.0" y="240.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">5</text>
@@ -565,7 +565,7 @@
 <text x="1358.0" y="206.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
 <rect x="1344" y="220" width="28" height="28" rx="3" fill="#0e4429"><title>2026-09-10: 1</title></rect>
 <text x="1358.0" y="240.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
-<rect x="1344" y="254" width="28" height="28" rx="3" fill="#39d353"><title>2026-09-11: 7</title></rect>
+<rect x="1344" y="254" width="28" height="28" rx="3" fill="#26a641"><title>2026-09-11: 7</title></rect>
 <text x="1358.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">7</text>
 <rect x="1344" y="288" width="28" height="28" rx="3" fill="#0e4429"><title>2026-09-12: 1</title></rect>
 <text x="1358.0" y="308.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
@@ -675,7 +675,7 @@
 <text x="1630.0" y="172.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">3</text>
 <rect x="1616" y="186" width="28" height="28" rx="3" fill="#39d353"><title>2026-11-04: 25</title></rect>
 <text x="1630.0" y="204.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">25</text>
-<rect x="1616" y="220" width="28" height="28" rx="3" fill="#39d353"><title>2026-11-05: 7</title></rect>
+<rect x="1616" y="220" width="28" height="28" rx="3" fill="#26a641"><title>2026-11-05: 7</title></rect>
 <text x="1630.0" y="240.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">7</text>
 <rect x="1616" y="254" width="28" height="28" rx="3" fill="#26a641"><title>2026-11-06: 4</title></rect>
 <text x="1630.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">4</text>
@@ -693,7 +693,7 @@
 <text x="1664.0" y="240.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
 <rect x="1650" y="254" width="28" height="28" rx="3" fill="#0e4429"><title>2026-11-13: 1</title></rect>
 <text x="1664.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
-<rect x="1650" y="288" width="28" height="28" rx="3" fill="#39d353"><title>2026-11-14: 7</title></rect>
+<rect x="1650" y="288" width="28" height="28" rx="3" fill="#26a641"><title>2026-11-14: 7</title></rect>
 <text x="1664.0" y="308.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">7</text>
 <rect x="1684" y="84" width="28" height="28" rx="3" fill="#0e4429"><title>2026-11-15: 1</title></rect>
 <text x="1698.0" y="104.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">1</text>
@@ -731,7 +731,7 @@
 <text x="1766.0" y="170.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">15</text>
 <rect x="1752" y="186" width="28" height="28" rx="3" fill="#39d353"><title>2026-12-02: 23</title></rect>
 <text x="1766.0" y="204.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">23</text>
-<rect x="1752" y="220" width="28" height="28" rx="3" fill="#39d353"><title>2026-12-03: 7</title></rect>
+<rect x="1752" y="220" width="28" height="28" rx="3" fill="#26a641"><title>2026-12-03: 7</title></rect>
 <text x="1766.0" y="240.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">7</text>
 <rect x="1752" y="254" width="28" height="28" rx="3" fill="#26a641"><title>2026-12-04: 5</title></rect>
 <text x="1766.0" y="274.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">5</text>
@@ -753,8 +753,10 @@
 <text x="1800.0" y="308.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">3</text>
 <rect x="1820" y="84" width="28" height="28" rx="3" fill="#26a641"><title>2026-12-13: 5</title></rect>
 <text x="1834.0" y="104.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">5</text>
-<rect x="1820" y="118" width="28" height="28" rx="3" fill="#26a641"><title>2026-12-14: 6</title></rect>
-<text x="1834.0" y="138.1" text-anchor="middle" font-family="monospace" font-size="17.36" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">6</text>
+<rect x="1820" y="118" width="28" height="28" rx="3" fill="#39d353"><title>2026-12-14: 12</title></rect>
+<text x="1834.0" y="136.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">12</text>
+<rect x="1820" y="152" width="28" height="28" rx="3" fill="#39d353"><title>2026-12-15: 81</title></rect>
+<text x="1834.0" y="170.6" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e6edf3" opacity="1" pointer-events="none">81</text>
 <text x="52" y="348" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" fill="#8b949e">Less</text>
 <rect x="88" y="334" width="26" height="26" rx="3" fill="#161b22"/>
 <rect x="119" y="334" width="26" height="26" rx="3" fill="#0e4429"/>
